@@ -8,6 +8,8 @@
 :page-pagination:
 :description: A "preview" site for the UI.
 :icons: font
+:page-readme:
+:page-repo: https://google.com
 
 [.float-group]
 --
