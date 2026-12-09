@@ -9,7 +9,13 @@
   --palette-dark-blue: #013c58;
   --palette-brown: #795548;
 
+  /* not nbah main colors */
+  --palette-purple: #443460;
+  --palette-green: #355845;
+  --palette-gold: ffc943;
+
   /* variants */
+  /* nbah vars */
   --palette-orange-tint: #fdeccc;
   --palette-green-tint: #f2fbe8;
   --palette-green-extra-tint: #f4fff0;
@@ -22,6 +28,11 @@
   --palette-emerald-light: #b2e6d8;
   --palette-emerald-extra-light: #e5f6f2;
   --palette-light-blue-tint: #e5f3f4;
+  /* not nbah */
+  --palette-purple-darkest: #110B1B;
+  --palette-purple-darker: #2C243B;
+  --palette-purple-lighter: #7C66A2;
+  --paletter-gold-darker: #4D3613;
 
   /* colors */
   --color-white: #fff;
@@ -47,29 +58,31 @@
   --body-font-size--desktop: 1.125em; /* 18px */
   --body-font-size--print: 0.9375em; /* 15px */
   --body-line-height: 1.15;
-  --body-font-color: var(--color-jet-70);
-  --body-font-family: "JetBrains Mono", "Roboto", sans-serif;
+  --body-font-color: var(--color-smoke-30);
+  --body-font-family: "Ubuntu", "JetBrains Mono", "Roboto", sans-serif;
   --body-font-weight-bold: 600;
   --monospace-font-family: "JetBrains Mono", "Roboto Mono", monospace;
   --monospace-font-weight-bold: 600;
+  --title-font-family: "Unbounded", "Ubuntu", "JetBrains Mono", "Roboto", sans-serif;
+  --title-font-weight-bold: 800;
   /* base */
-  --body-background: var(--palette-yellow-tint);
-  --panel-background: var(--palette-green-tint);
+  --body-background: var(--palette-purple-darkest);
+  --panel-background: var(--palette-purple-darker);
   --panel-border-color: var(--color-smoke-90);
   --scrollbar-track-color: var(--color-smoke-30);
   --scrollbar-thumb-color: var(--color-gray-10);
   --scrollbar_hover-thumb-color: var(--color-gray-30);
   /* navbar */
-  --navbar-background: var(--palette-emerald);
+  --navbar-background: var(--palette-purple);
   --navbar-font-color: var(--color-white);
-  --navbar_hover-background: var(--palette-emerald-shadow);
+  --navbar_hover-background: var(--palette-purple-lighter);
   --navbar-button-background: var(--palette-emerald-light);
   --navbar-button-border-color: var(--palette-emerald);
   --navbar-button-font-color: var(--palette-emerald);
   --navbar-menu-border-color: var(--panel-border-color);
-  --navbar-menu-background: var(--palette-emerald-light);
+  --navbar-menu-background: var(--palette-purple);
   --navbar-menu-font-color: var(--body-font-color);
-  --navbar-menu_hover-background: var(--palette-emerald-extra-light);
+  --navbar-menu_hover-background: var(--palette-purple-lighter);
   /* nav */
   --nav-background: var(--panel-background);
   --nav-border-color: var(--color-gray-10);
@@ -77,7 +90,7 @@
   --nav-heading-font-color: var(--color-jet-30);
   --nav-muted-color: var(--color-gray-70);
   --nav-panel-divider-color: var(--palette-green-tint);
-  --nav-secondary-background: var(--palette-yellow-tint);
+  --nav-secondary-background: var(--palette-gold-darker);
   /* toolbar */
   --toolbar-background: var(--panel-background);
   --toolbar-border-color: var(--panel-border-color);
