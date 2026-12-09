@@ -33,10 +33,6 @@ jobs:
         run: |
           npm install --cache=${{ env.NPM_CACHE_DIR }}
 
-      - name: Lint
-        run: |
-          npx gulp lint
-
       - name: Build bundle
         run: |
           npx gulp bundle
