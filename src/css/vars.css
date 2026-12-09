@@ -68,7 +68,7 @@
   /* base */
   --body-background: var(--palette-purple-darkest);
   --panel-background: var(--palette-purple-darker);
-  --panel-border-color: var(--color-smoke-90);
+  --panel-border-color: var(--color-jet-30);
   --scrollbar-track-color: var(--color-smoke-30);
   --scrollbar-thumb-color: var(--color-gray-10);
   --scrollbar_hover-thumb-color: var(--color-gray-30);
@@ -87,7 +87,7 @@
   --nav-background: var(--panel-background);
   --nav-border-color: var(--color-gray-10);
   --nav-line-height: 1.35;
-  --nav-heading-font-color: var(--color-jet-30);
+  --nav-heading-font-color: var(--color-smoke-50);
   --nav-muted-color: var(--color-gray-70);
   --nav-panel-divider-color: var(--palette-green-tint);
   --nav-secondary-background: var(--palette-gold-darker);
